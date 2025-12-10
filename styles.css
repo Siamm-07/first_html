@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: blueviolet;
+}
+body{
+    font-family: "Inter", sans-serif;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: blueviolet;
+}
+
+#main-para{
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 1.5;
+    font-size: 2.5;
+    font-style: oblique;
+}
+
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+img{
+    border-radius: 50%;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: var(--color-primary);
+}

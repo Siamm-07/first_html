@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+    <!-- GET FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Internal styling*/
+        h1{
+            padding: 20px;
+            border: 1px solid #8F0177;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 style="color: #8F0177; background-color: #FFCDC9;">Welcome to Saintgits - HTML Session</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contacts</a></li>
+        </ul>
+    </nav>
+    <main>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <h2 class="sub-text" style="color: blueviolet;">Lets discuss some important tags</h2>
+        <article>
+            <section>
+                <p id="main-para">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus assumenda enim quam incidunt corrupti dignissimos ducimus ullam tempore. Nobis est accusamus earum error nisi eligendi nostrum numquam perferendis optio placeat.
+                </p>
+                <!-- Unordered List -->
+                <ul>
+                    <li>header</li>    
+                    <li>nav</li>
+                    <li>figure</li>
+                </ul>
+                <!-- Ordered List -->
+                <ol>
+                    <li>aside</li>
+                    <li>main</li>
+                    <li>article</li>
+                </ol>
+                <figure>
+                    <img src="https://miro.medium.com/1*BxTA9zYVYtTwwWdSm7drOw.jpeg" alt=""  width="500">
+                    <figcaption>Tom and Jerry</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Rapunzel_Render.webp" alt=""  width="500">
+                    <figcaption>Rapunzel</figcaption>
+                </figure>
+            </section>
+        </article>
+
+        <article>
+            <h2 class="sub-text">Useful links</h2>
+            <section>
+                <ul>
+                    <li><a href="https://www.google.com/?zx=1765346214693&no_sw_cr=1">Google home page</a></li>
+                    <li><a href="https://www.canva.in/">Canva</a></li>
+                    <li><a href="https://chatgpt.com/" target="_blank">Chatgpt</a></li>
+                    <li><a href="https://yip.kerala.gov.in/" target="_blank">YIP 8.0</a></li>
+                    <a href="https://oceanofpdf.com/" target="_blank">
+                        <img src="https://images.squarespace-cdn.com/content/v1/5f13643bd87ba32558d653e7/fbe95804-f2e0-42b5-b20a-ff91c0a8bde8/sabina-sturzu-pAk7WnfquaI-unsplash.jpg" alt="" width="150">
+                    </a>
+                </ul>
+            </section>
+        </article>
+        <article>
+            <form>
+                <h2>Registration Form</h2>
+                <div>
+                    <label for="name">Name: </label>
+                    <input type="text" id="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="password">Password: </label>
+                    <input type="password" id="password" required>
+                </div>
+                <br>
+                <div>
+                    <label for="number">Phone Number: </label>
+                    <input type="number" id="number" required>
+                </div>
+                <br>
+                <div>
+                    <label for="">Branches:</label>
+                    <br>
+                    <select name="" id="branchesDropDown">
+                        <option value="ER">Electronics and Computer</option>
+                        <option value="ECE">Electronics and Communication</option>
+                        <option value="CS">Computer Science</option>
+                    </select>
+                </div>
+                <br>
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <p>
+                        <input type="radio" name="gender" id="male" value="m">
+                        <label for="male">Male</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="gender" id="female" value="f">
+                        <label for="female">Female</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="gender" id="transgender" value="t">
+                        <label for="transgender">Transgender</label>
+                    </p>
+                </fieldset>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </article>
+    </main>
+    <h3>Together</h3>
+    <h4>Whihc is not AI</h4>
+    <h5>Pure coding</h5>
+    <h6>Lets begin!!</h6>
+</body>
+</html>
